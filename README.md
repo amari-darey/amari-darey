@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working as a Python language teacher<br>🌱 I'm currently learning C#<br>⚡ Fun fact: I am a Dungeon & Dragons master and storyteller in the Vampire: The Masquerade <br>😞 Old acc: github.com/cursed-amari
+🔭 I'm currently working as a Python language teacher<br>🌱 I'm currently learning C++<br>⚡ Fun fact: I am a Dungeon & Dragons master and storyteller in the Vampire: The Masquerade <br>😞 Old acc: github.com/cursed-amari
 
 
 # 💻 Tech Stack:
